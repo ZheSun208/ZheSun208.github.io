@@ -1,13 +1,13 @@
 ---
 permalink: /
-title: "孙哲（广州大学 网络空间安全学院）"
+title: "孙哲（PhD, Professor）"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-教授（PhD, Professor）  
+广州大学网络空间安全学院教授  
 中国科学院大学博士，中国科学院院长奖获得者  
 
 Looking for Students
