@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-副教授，硕士生导师（PhD, Associate Professor）  
+教授（PhD, Professor）  
 中国科学院大学博士，中国科学院院长奖获得者  
 
 Looking for Students
